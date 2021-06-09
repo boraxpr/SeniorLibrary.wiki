@@ -8,7 +8,9 @@ When a request (Entrying object) is create, its Downloadable is default = false 
 Therefore, no one can download after create a request <br>
 To make download available on the view, Downloadable must be changed to true <br>
 Admin can see every requests <br>
-Lecturer can see only requests that has Lecturer username as BookAdvisor <br> <br>
+Lecturer can see only requests that has Lecturer username as BookAdvisor <br> 
+Lecturer has an approve button to change Downloadable to true<br>
+students can see only their own requests <br>
 ### From Book (Document) to Entrying (Borrow Request)
 The Flow control starts at /Pages/Requests/Create which we lock the BookAdvisor to follow the Book.Advisor <br>
 This is make sense because we let user select Book from the table -> Auto-filled Book name, Book Advisor <br>
