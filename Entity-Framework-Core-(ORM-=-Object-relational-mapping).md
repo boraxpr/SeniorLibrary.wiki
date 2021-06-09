@@ -4,7 +4,7 @@ Entity Framework Core library enables a virtual database.<br>
 **Every objects that we want to save in the database must be declared in this file as a type DbSet<Object>** <br>
 **Identity (Users) is saved automatically**
 # /Models
-**All data model must be declared here. In other words, the table in the database will follow attributes in these objects**
+**All data model must be declared here. <br> In other words, the table in the database will follow attributes in these objects**
 Therefore, to create a table : Create a new object in /Models then add it in the /Data/SeniorLibraryContext.cs as a DbSet<ObjectName><br>
 After that, in terminal emulator : <br>
 `dotnet ef migrations add NewMigration` _This is like a GitHub Commit and the string after add can be anything to name your migration_<br>
