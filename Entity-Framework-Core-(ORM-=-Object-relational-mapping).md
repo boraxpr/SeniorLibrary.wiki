@@ -1,7 +1,7 @@
 The project is using an ORM tool. <br>
 Entity Framework Core library enables a virtual database.<br>
 # /Data/SeniorLibraryContext.cs<br>
-**Every objects that we want to save in the database must be declared in this file as a type DbSet<Object>**
+**Every objects that we want to save in the database must be declared in this file as a type DbSet<Object>** <br>
 **Identity (Users) is saved automatically**
 # /Models
 **All data model must be declared here. In other words, the table in the database will follow attributes in these objects**
