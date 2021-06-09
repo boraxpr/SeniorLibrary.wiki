@@ -2,3 +2,6 @@
 * # [Code-Database connection](https://github.com/boraxpr/SeniorLibrary/wiki/Code-Database-connection)
 * # [Object relational mapping](https://github.com/boraxpr/SeniorLibrary/wiki/Entity-Framework-Core-(ORM-=-Object-relational-mapping))
 * # [Razor-Pages](https://github.com/boraxpr/SeniorLibrary/wiki/Razor-Pages)
+* # [Approval-Download System](https://github.com/boraxpr/SeniorLibrary/wiki/Approval-Download-System)
+* # [Statistics system](https://github.com/boraxpr/SeniorLibrary/wiki/Statistics-system)
+* # [Don't update Entity Framework version](https://github.com/boraxpr/SeniorLibrary/wiki/Don't-update-ef-versions)
