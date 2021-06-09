@@ -2,6 +2,7 @@ The project is using an ORM tool. <br>
 Entity Framework Core library enables a virtual database.<br>
 # /Data/SeniorLibraryContext.cs<br>
 **Every objects that we want to save in the database must be declared in this file as a type DbSet<Object>**
+**Identity (Users) is saved automatically**
 # /Models
 **All data model must be declared here. In other words, the table in the database will follow attributes in these objects**
 Therefore, to create a table : Create a new object in /Models then add it in the /Data/SeniorLibraryContext.cs as a DbSet<ObjectName><br>
